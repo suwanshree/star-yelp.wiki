@@ -1,5 +1,5 @@
 # Database Schema
-![star-yelp-db-schema](https://user-images.githubusercontent.com/67022520/167617011-df9d7609-ff67-42d5-9a66-ffd29187cb96.png)
+![db-schema](https://user-images.githubusercontent.com/67022520/167678532-3e4ccf78-6b98-4e6c-8f67-e47247f40d7c.png)
 
 # Backend API Routes 
 Star Yelp uses the following api routes for the backend.
