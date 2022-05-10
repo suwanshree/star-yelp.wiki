@@ -16,18 +16,18 @@ Users can sign up, log in, or log in as a demo user.
 * `POST /login`
 
 ## Listings
-* `GET /api/listings`: get a list of all the listings 
-* `GET /api/listings/:listingId`: get details of a specific listing
-* `POST /api/listings`: add a new listing
-* `PUT /api/listings/:listingId`: edit details of a listing
-* `DELETE /api/listings/:listingId`: delete a listing, including all associated records
+* `GET /listings`: get a list of all the listings 
+* `GET /listings/:listingId`: get details of a specific listing
+* `POST /listings`: add a new listing
+* `PUT /listings/:listingId`: edit details of a listing
+* `DELETE /listings/:listingId`: delete a listing, including all associated records
 
 ## Reviews
-* `GET /api/reviews`: get a list of all the reviews 
-* `GET /api/reviews/:reviewId`: get details of a specific review
-* `POST /api/reviews`: add a new review
-* `PUT /api/reviews/:reviewId`: edit details of a review
-* `DELETE /api/reviews/:reviewId`: delete a review
+* `GET /reviews`: get a list of all the reviews 
+* `GET /reviews/:reviewId`: get details of a specific review
+* `POST /reviews`: add a new review
+* `PUT /reviews/:reviewId`: edit details of a review
+* `DELETE /reviews/:reviewId`: delete a review
 
 
 
