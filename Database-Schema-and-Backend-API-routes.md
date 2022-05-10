@@ -23,7 +23,6 @@ Users can sign up, log in, or log in as a demo user.
 * `DELETE /listings/:listingId`: delete a listing, including all associated records
 
 ## Reviews
-* `GET /reviews`: get a list of all the reviews 
 * `GET /reviews/:reviewId`: get details of a specific review
 * `POST /reviews`: add a new review
 * `PUT /reviews/:reviewId`: edit details of a review
