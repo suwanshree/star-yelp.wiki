@@ -15,5 +15,5 @@ The Database schema for the app in line with the provided Feature list and User 
 Wireframes and Frontend routes that users can interact with.
 
 ## [Heroku Link](https://)
-Visit the website on Heroku @ https://
+Visit the website on Heroku @ https:// <-- (link coming soon!) -->
 
