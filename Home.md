@@ -9,10 +9,10 @@ List of features needed for the minimum viable product, MVP
 List of User Stories based on the feature list.
 
 ## [Database Schema and Backend API routes](https://github.com/)
-The Database schema for the app in line with the provided Feature list & User stories along with the backend API routes.
+The Database schema for the app in line with the provided Feature list and User stories along with the backend API routes.
 
-## [Frontend Routes](https://github.com/)
-Frontend routes that users can interact with.
+## [Wireframes and Frontend Routes](https://github.com/)
+Wireframes and Frontend routes that users can interact with.
 
 ## [Heroku Link](https://)
 Visit the website on Heroku @ https://
