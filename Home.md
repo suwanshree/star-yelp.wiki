@@ -5,11 +5,11 @@ Listed below are all links to important relevant information about the app. I ho
 ## [Feature List](https://github.com/)
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria](https://github.com/)
-List of User Stories based on the feature list, and their respective acceptance criteria.
+## [User Stories](https://github.com/)
+List of User Stories based on the feature list.
 
 ## [Database Schema and Backend API routes](https://github.com/)
-The Database schema for the app in line with the provided Feature list, User stories and Acceptance Criteria along with the backend API routes that go with it.
+The Database schema for the app in line with the provided Feature list & User stories along with the backend API routes that go with it.
 
 ## [Frontend Routes](https://github.com/)
 Frontend routes that users can interact with.
