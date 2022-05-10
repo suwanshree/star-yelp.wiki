@@ -15,5 +15,5 @@ The Database schema for the app in line with the provided Feature list & User st
 Frontend routes that users can interact with.
 
 ## [Heroku Link](https://)
-https://
+Visit the website on Heroku @ https://
 
