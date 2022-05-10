@@ -1,7 +1,7 @@
 ## 1. New account creation, log in, log out and demo user login
 * Users can sign up, log-in, and log out.
 * Users can use a demo account and log-in to try out the site.
-* Demo user account will have a few listings seeded in.
+* Demo user account will have a few listings and reviews seeded in.
 * After logging in, users are redirected to the listings page which displays all listings on the website.
 * Logged out users will only have access to the main splash page. They must log in, register, or use the demo user to access the rest of the site.
 
