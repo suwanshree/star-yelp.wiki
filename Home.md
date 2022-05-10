@@ -1,5 +1,5 @@
 # Welcome to the star-yelp wiki! 
-Star Yelp is a Yelp clone but for all the places/businesses you can visit in the video game Star Citizen. Users can view and review all listings made by all users while also being able to add, edit and delete their own listings. Reviews left by users on a listing can also be updated and deleted. Say Goodbye to bad service in the 'verse as with this app you are assured the best experience when you visit!
+Star Yelp is a Yelp clone but for all the places/businesses you can visit in the video game [Star Citizen](https://robertsspaceindustries.com/). Users can view and review all listings made by all users while also being able to add, edit and delete their own listings. Reviews left by users on a listing can also be updated and deleted. Say Goodbye to bad service in the 'verse as with this app you are assured the best experience when you visit!
 Listed below are all links to important relevant information about the app. I hope this is informational and thank you for visiting! 
 
 ## [Feature List](https://github.com/)
