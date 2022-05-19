@@ -14,6 +14,6 @@ The Database schema for the app in line with the provided Feature list and User 
 ## [Wireframes and Frontend Routes](https://github.com/suwanshree/star-yelp/wiki/Wireframes-and-Frontend-Routes)
 Wireframes and Frontend routes that users can interact with.
 
-## [Heroku Link](https://)
-Visit the website on Heroku @ (https://star-yelp.herokuapp.com/)
+## [Heroku Link](https://star-yelp.herokuapp.com/)
+Visit the website on Heroku @ https://star-yelp.herokuapp.com/
 
